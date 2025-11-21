@@ -1,0 +1,360 @@
+/* ===========================
+   Base Styles
+=========================== */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #ededed;
+  color: #202020;
+}
+
+/* ===========================
+   Color Variables
+=========================== */
+:root {
+  --india-green: #138808;
+  --india-orange: #ff9933;
+  --banner-bg: var(--india-green);
+  --banner-accent: var(--india-orange);
+}
+
+/* ===========================
+   Site Banner / Header
+=========================== */
+.site-banner {
+  width: 100%;
+  background: var(--banner-bg);
+  box-sizing: border-box;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  border-bottom: 6px solid var(--banner-accent);
+  display: flex;
+  align-items: center;
+  height: 110px;
+}
+.banner-title {
+  flex: 0 0 18%;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 2rem;
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: var(--banner-accent);
+  background: #fff;
+  border-right: 3px solid var(--banner-accent);
+  height: 100%;
+  box-sizing: border-box;
+}
+.banner-nav {
+  flex: 1 1 82%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2rem;
+  padding-right: 3rem;
+  height: 100%;
+  background: transparent;
+}
+.banner-nav a {
+  color: #fff;
+  font-weight: bold;
+  background: var(--banner-accent);
+  padding: 0.8rem 1.4rem;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-left: 0.6rem;
+  font-size: 1.2rem;
+  border: 3px solid #fff;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 6px rgba(19,136,8,0.08);
+  transition: background 0.22s, color 0.22s, border 0.22s;
+}
+.banner-nav a:hover,
+.banner-nav .nav-home {
+  background: #fff;
+  color: var(--india-green);
+  border: 3px solid var(--banner-accent);
+}
+
+/* ===========================
+   Main Content
+=========================== */
+main {
+  max-width: 1000px;
+  margin: 2rem auto 2rem auto;
+  padding: 2.5rem 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  min-height: 300px;
+  text-align: center;
+  line-height: 1.7;
+  margin-bottom: 1.5em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-align: center;
+}
+
+/* ===========================
+   Taj Mahal Hero Image
+=========================== */
+.Taj-Mahal {
+  width: 100vw;
+  max-width: 100vw;
+  display: block;
+  margin: 0;
+  height: 600px; /* Adjust as preferred */
+  object-fit: cover;
+  object-position: center;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* ===========================
+   Image Row
+=========================== */
+.image-row {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+.image-row img {
+  width: 500px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+@media (max-width: 850px) {
+  .image-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+  }
+  .image-row img {
+    width: 90vw;
+    height: 170px;
+    max-width: 350px;
+  }
+}
+
+/* ===========================
+   Large Image Row - Left Variant
+=========================== */
+.large-image-row {
+  display: flex;
+  width: 100%;
+  max-width: 100vw;
+  margin: 2rem 0;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+.large-image-left {
+  flex: 0 0 56%;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  overflow: hidden;
+}
+.large-image-left img {
+  width: 100%;
+  height: 100%;
+  max-height: 800px;
+  object-fit: cover;
+  border-radius: 12px 0 0 12px;
+  display: block;
+  border: 10px solid #ff9933;
+  box-shadow: 0 4px 18px rgba(19,136,8,0.07);
+}
+
+/* ===========================
+   Large Image Row - Right Variant
+=========================== */
+.large-image-row.right {
+  display: flex;
+  width: 100%;
+  max-width: 100vw;
+  margin: 2.5rem 0;
+  align-items: center;
+  box-sizing: border-box;
+  flex-direction: row;
+  gap: 4rem;
+}
+.large-image-text {
+  flex: 1;
+  background: #fff;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  border-radius: 12px 0 0 12px;
+  box-shadow: 0 0 10px rgba(19,136,8,0.08);
+  min-width: 0;
+}
+.big-text {
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.large-image-right {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.large-image-right img {
+  width: 280px;
+  height: auto;
+  max-height: 320px;
+  border-radius: 14px;
+  border: 5px solid #ff9933;
+  box-shadow: 0 4px 18px rgba(19,136,8,0.08);
+  display: block;
+  background: #fff;
+}
+
+/* ===========================
+   India Columns & Images Row
+=========================== */
+.india-columns {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+.india-column {
+  flex: 1 1 0;
+  max-width: 440px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(19,136,8,0.07);
+  padding: 1.5rem 1rem 1.2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.india-column img {
+  width: 100%;
+  max-width: 370px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 3px solid #ff9933;
+}
+.india-column p {
+  text-align: left;
+  width: 100%;
+}
+.india-image-row {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2.5rem 0 0 0;
+}
+.india-image-row img {
+  width: 30vw;
+  max-width: 370px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid #138808;
+  box-shadow: 0 2px 10px rgba(19,136,8,0.07);
+  background: #fff;
+}
+
+/* ===========================
+   Footer Styles
+=========================== */
+.site-footer {
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  background: #138808;
+  color: #fff;
+  text-align: center;
+  padding: 1.2rem 0 1.2rem 0;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  border-top: 4px solid #ff9933;
+  position: relative;
+  bottom: 0;
+}
+
+/* ===========================
+   Responsive Queries
+=========================== */
+@media (max-width: 900px) {
+  .banner-title {
+    font-size: 2.1rem;
+    min-width: 130px;
+    padding-left: 1rem;
+  }
+  .banner-nav { padding-right: 1rem; }
+  .large-image-row {
+    flex-direction: column;
+  }
+  .large-image-left,
+  .large-image-text {
+    flex: unset;
+    width: 100%;
+    border-radius: 12px;
+  }
+  .large-image-left img {
+    border-radius: 12px 12px 0 0;
+    max-height: 240px;
+  }
+  .large-image-text {
+    border-radius: 0 0 12px 12px;
+    padding: 1.2rem;
+  }
+  .large-image-row.right {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .large-image-right img {
+    width: 96vw;
+    max-width: 330px;
+    height: auto;
+    border-radius: 0 0 12px 12px;
+    max-height: 240px;
+  }
+  .large-image-text {
+    border-radius: 12px 12px 0 0;
+    padding: 1.2rem;
+  }
+  .india-columns {
+    flex-direction: column;
+    gap: 1.2rem;
+    align-items: center;
+  }
+  .india-image-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .india-image-row img {
+    width: 85vw;
+    height: 130px;
+  }
+  .india-column img {
+    height: 130px;
+  }
+}
+@media (max-width: 700px) {
+  .site-banner { flex-direction: column; height: auto; }
+  .banner-title { width: 100%; border-right: none; border-bottom: 3px solid var(--banner-accent); }
+  .banner-nav { width: 100%; gap: 0.4rem; padding: 1rem; justify-content: flex-start; flex-wrap: wrap; }
+  main { padding: 1rem; }
+}
